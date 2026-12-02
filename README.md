@@ -97,12 +97,14 @@
 ## Skills 
 
 - **Languages:** Kotlin, Swift, TypeScript, C#, Python, Java, C/C++ 
-- **Frameworks**: Kotlin Multiplatform, Jetpack Compose, React / React Native, Xamarin, Unity3D, raylib - **Platforms**: Android, iOS, tvOS, watchOS, Android Auto, Oculus Quest 
+- **Frameworks**: Kotlin Multiplatform, Jetpack Compose, React / React Native, Xamarin, Unity3D, raylib
+- **Platforms**: Android, iOS, tvOS, watchOS, Android Auto, Oculus Quest 
 - **Architecture**: Clean Architecture, MVVM, MVI, Flux/Redux, Reactive/Functional, SOLID 
 - **AI/ML**: Azure AI Services, Genetic Algorithms, Neural Networks, Procedural Content Generation 
-- **Quantum Computing**: Qiskit, Post-Quantum Cryptography (Kyber), Quantum Algorithm Design 
+- **Quantum Computing**: Qiskit, Post-Quantum Cryptography, Quantum Algorithms 
 - **CI/CD**: GitHub Actions, Jenkins, GitLab CI, Fastlane, Maestro, automated testing 
 - **Leadership**: Agile/Scrum management, code review culture, developer mentoring, cross-team coordination 
+- **Agentic Development**: Claude Code, MCP servers & tools, Agent Skills, hooks & plugins, multi-agent workflows, context engineering
 
 ## Education 
 
