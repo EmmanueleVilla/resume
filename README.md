@@ -96,15 +96,15 @@
 
 ## Skills 
 
-- **Languages:** Kotlin, Swift, TypeScript, C#, Python, Java, C/C++ 
+- **Languages:** Kotlin, Swift, TypeScript, C#, Python, Java, C/C++
 - **Frameworks**: Kotlin Multiplatform, Jetpack Compose, React / React Native, Xamarin, Unity3D, raylib
-- **Platforms**: Android, iOS, tvOS, watchOS, Android Auto, Oculus Quest 
-- **Architecture**: Clean Architecture, MVVM, MVI, Flux/Redux, Reactive/Functional, SOLID 
-- **AI/ML**: Azure AI Services, Genetic Algorithms, Neural Networks, Procedural Content Generation 
-- **Quantum Computing**: Qiskit, Post-Quantum Cryptography, Quantum Algorithms 
-- **CI/CD**: GitHub Actions, Jenkins, GitLab CI, Fastlane, Maestro, automated testing 
-- **Leadership**: Agile/Scrum management, code review culture, developer mentoring, cross-team coordination 
+- **Platforms**: Android, iOS, tvOS, watchOS, Android Auto, Oculus Quest
+- **Architecture**: Clean Architecture, MVVM, MVI, Flux/Redux, Reactive/Functional, SOLID, Dependency Injection, OOP
 - **Agentic Development**: Claude Code, MCP servers & tools, Agent Skills, hooks & plugins, multi-agent workflows, context engineering
+- **AI/ML**: Azure AI Services, Genetic Algorithms, Neural Networks, Procedural Content Generation
+- **Quantum Computing**: Qiskit, Post-Quantum Cryptography (Kyber), Quantum Algorithm Design
+- **CI/CD & Monitoring**: GitHub Actions, Jenkins, GitLab CI, Fastlane, Bitrise, AppCenter, Maestro, automated & UI testing, code coverage, Firebase, Crashlytics
+- **Leadership & Collaboration**: Agile/Scrum, Kanban, GitLab Flow, code review culture, developer mentoring, cross-team coordination, Jira, Confluence, Trello, Asana, Slack, Writerside
 
 ## Education 
 
