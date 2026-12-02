@@ -99,11 +99,11 @@
 - **Languages:** Kotlin, Swift, TypeScript, C#, Python, Java, C/C++
 - **Frameworks**: Kotlin Multiplatform, Jetpack Compose, React / React Native, Xamarin, Unity3D, raylib
 - **Platforms**: Android, iOS, tvOS, watchOS, Android Auto, Oculus Quest
-- **Architecture**: Clean Architecture, MVVM, MVI, Flux/Redux, Reactive/Functional, SOLID, Dependency Injection, OOP
-- **Agentic Development**: Claude Code, MCP servers & tools, Agent Skills, hooks & plugins, multi-agent workflows, context engineering
+- **Architecture**: Clean Architecture, MVVM, MVI, Flux/Redux, Reactive/Functional, SOLID, OOP
+- **Agentic Development**: Claude Code, MCP servers & tools, Agent Skills, hooks & plugins
 - **AI/ML**: Azure AI Services, Genetic Algorithms, Neural Networks, Procedural Content Generation
 - **Quantum Computing**: Qiskit, Post-Quantum Cryptography (Kyber), Quantum Algorithm Design
-- **CI/CD & Monitoring**: GitHub Actions, Jenkins, GitLab CI, Fastlane, Bitrise, AppCenter, Maestro, automated & UI testing, code coverage, Firebase, Crashlytics
+- **CI/CD & Monitoring**: GitHub, Jenkins, GitLab CI, Fastlane, Bitrise, AppCenter, Maestro, Firebase, Crashlytics
 - **Leadership & Collaboration**: Agile/Scrum, Kanban, GitLab Flow, code review culture, developer mentoring, cross-team coordination, Jira, Confluence, Trello, Asana, Slack, Writerside
 
 ## Education 
