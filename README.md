@@ -83,8 +83,9 @@
 
 ## Personal Projects 
 
-- [**MiuLingo**](https://play.google.com/store/apps/details?id=com.shadowings.gero): A duolingo-like application to learn Ancient Egyptian hieroglyphs. 
-- [**Taskagotchi**](https://play.google.com/store/apps/details?id=com.shadowings.taskgotchi): A retro Windows 98-style task manager simulation game where you manage a fake system. 
+- **MiuLingo** ([Android](https://play.google.com/store/apps/details?id=com.shadowings.gero) · [iOS](https://apps.apple.com/us/app/miulingo/id6834401216)): A duolingo-like application to learn Ancient Egyptian hieroglyphs.
+- **Taskagotchi** ([Android](https://play.google.com/store/apps/details?id=com.shadowings.taskgotchi) · [iOS](https://apps.apple.com/us/app/taskagotchi/id6837928666)): A retro Windows 98-style task manager simulation game where you manage a fake system. 
+- **Scribens** ([Android](https://play.google.com/store/apps/details?id=com.shadowings.scribens) · [iOS](https://apps.apple.com/us/app/scribens-typing-game/id6841927629)): A typing game set in ancient Rome where you defend the fort by typing Latin words, with upgrades between waves and boss fights.
 - [**Kyber-KMP**](https://github.com/EmmanueleVilla/KyberKmp): Post Quantum Cryptography client/server architecture in KMP. 
 - [**WaterPeePoop**](https://play.google.com/store/apps/details?id=com.shadowings.waterpeepoo.enhanced&hl=it): Jetpack Compose + Room Android app tracking daily hydration and nutrition metrics. 
 - [**Renshuu Widget**](https://github.com/EmmanueleVilla/renshuu_widget): A widget-only app that connects to Renshuu to show your Japanese learning progress. 
